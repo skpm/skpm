@@ -91,7 +91,7 @@ if (!skpmConfig.manifest) {
   process.exit(1)
 }
 
-const output = path.join(process.cwd(), skpmConfig.main)
+const output = path.resolve(skpmConfig.main)
 const manifest = path.join(process.cwd(), skpmConfig.manifest)
 
 if (!fs.existsSync(path.join(output, 'Contents', 'Sketch'))) {
